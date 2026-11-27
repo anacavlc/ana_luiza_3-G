@@ -1,0 +1,358 @@
+
+header {
+  background-color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1,
+section h2,
+.bloco h3 {
+  color: #b76e89;
+}
+
+header h1 {
+  font-size: 25px;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav button {
+  background: none;
+  border: none;
+  color: #55434b;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+nav button:hover {
+  color: #c47b98;
+}
+
+main {
+  padding: 40px;
+}
+
+section {
+  background-color: white;
+  padding: 30px;
+  border: 4px solid #b76e89;
+  border-radius: 10px;
+}
+
+.sobre {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.foto img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #b76e89;
+}
+
+.descricao {
+  max-width: 500px;
+}
+
+.bloco {
+  background-color: #fff4f7;
+  padding: 20px;
+  margin-top: 20px;
+  border: 2px solid #b76e89;
+  border-radius: 10px;
+}
+
+.bloco h3,
+.item-bimestre h4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.bloco h3 {
+  margin: 0;
+}
+
+.bimestres-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.item-bimestre {
+  background-color: white;
+  padding: 15px;
+  border: 1px solid #b76e89;
+  border-radius: 8px;
+}
+
+.item-bimestre h4 {
+  margin: 0;
+}
+
+.item-bimestre p {
+  padding-top: 10px;
+  border-top: 1px solid #e8c5d1;
+}
+
+.materias {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.materias .bloco {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #b76e89;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.materias .bloco:hover {
+  background-color: #fce8ef;
+}
+
+section button {
+  background-color: #fff4f7;
+  color: #b76e89;
+  padding: 10px 18px;
+  border: 1px solid #b76e89;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+section button:hover {
+  background-color: #b76e89;
+  color: white;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin-top: 25px;
+}
+
+form input,
+.form-conteudo textarea {
+  padding: 12px;
+  border: 1px solid #d9a7b8;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+form input:focus,
+.form-conteudo textarea:focus {
+  border-color: #b76e89;
+}
+
+form button {
+  background-color: #b76e89;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #a45c77;
+}
+
+section p button {
+  margin-left: 8px;
+  margin-bottom: 0;
+}
+
+main:has(form:not(.form-materia):not(.form-conteudo):not(.form-link)) {
+  display: flex;
+  justify-content: center;
+}
+
+main:has(form:not(.form-materia):not(.form-conteudo):not(.form-link)) section {
+  width: 100%;
+  max-width: 500px;
+}
+
+form:not(.form-materia):not(.form-conteudo):not(.form-link) {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+section:has(form:not(.form-materia):not(.form-conteudo):not(.form-link)) h2,
+section:has(form:not(.form-materia):not(.form-conteudo):not(.form-link)) p {
+  text-align: center;
+}
+
+
+.form-materia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  max-width: none;
+  margin: 20px 0;
+  gap: 10px;
+}
+
+.form-materia input {
+  grid-column: 1 / -1;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-materia button {
+  width: 100%;
+  margin: 0;
+}
+
+.acoes-materia {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  cursor: default;
+}
+
+.acoes-materia button {
+  width: auto;
+  margin: 0;
+}
+
+
+.form-conteudo {
+  width: 100%;
+  max-width: none;
+  margin: 15px 0;
+}
+
+.form-conteudo textarea {
+  width: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+  font-family: inherit;
+  resize: none;
+  overflow: hidden;
+  line-height: 1.5;
+}
+
+.botoes-conteudo,
+.acoes-conteudo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.botoes-conteudo button,
+.acoes-conteudo button {
+  width: auto;
+  margin: 0;
+}
+
+.conteudo-salvo p {
+  white-space: pre-wrap;
+  line-height: 1.6;
+}
+
+
+.galeria-projetos {
+  margin-top: 20px;
+}
+
+.lista-imagens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.imagem-projeto {
+  width: 180px;
+}
+
+.imagem-projeto img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #b76e89;
+}
+
+.imagem-projeto button {
+  width: 100%;
+  margin: 8px 0 0;
+}
+
+.botao-imagem {
+  display: inline-block;
+  background-color: #fff4f7;
+  color: #b76e89;
+  padding: 10px 18px;
+  border: 1px solid #b76e89;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.botao-imagem:hover {
+  background-color: #b76e89;
+  color: white;
+}
+
+.botao-imagem input {
+  display: none;
+}
+
+.galeria-projetos p {
+  font-size: 13px;
+  color: #80616d;
+}
+
+.form-link {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: none;
+  margin: 25px 0;
+  padding: 0;
+  box-sizing: border-box;
+  gap: 15px;
+}
+
+.form-link input {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.botoes-link {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  gap: 10px;
+}
+
+.botoes-link button {
+  flex: 1;
+  width: 50%;
+  margin: 0;
+}
